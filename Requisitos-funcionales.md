@@ -1,5 +1,6 @@
 ## Requisitos Funcionales 
 ![_Ilustración_ ](https://github.com/SistemasTecTlaxiaco/SistemHuerto/blob/main/Imagenes/wiki/RFG.png)
+
 _Ilustración_
 
 # RF-01
