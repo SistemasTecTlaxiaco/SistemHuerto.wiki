@@ -1,1 +1,0 @@
-**Apartado para la descripción del sistema.**
