@@ -1,0 +1,1 @@
+En este apartado se anotan los cambios realizados en el Proyecto.
