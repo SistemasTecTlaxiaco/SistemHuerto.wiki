@@ -1,1 +1,0 @@
-<Subtitle><**Apartado para los requisitos de almacenamiento de información**>
