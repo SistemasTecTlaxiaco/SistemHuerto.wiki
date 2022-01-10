@@ -19,6 +19,6 @@
 > > ## [Diagramas de casos de usos](https://github.com/SistemasTecTlaxiaco/SistemHuerto/wiki/Diagramas-de-casos-de-usos)
 > > ## [Definición de actores ](https://github.com/SistemasTecTlaxiaco/SistemHuerto/wiki/Definici%C3%B3n-de-actores)
 > > ## [Casos de uso del sistema](https://github.com/SistemasTecTlaxiaco/SistemHuerto/wiki/Casos-de-Uso-del-sistema)
-> [Requisitos no funcionales](https://github.com/SistemasTecTlaxiaco/SistemHuerto/wiki/Requisitos-no-funcionales)
+> ## [Requisitos no funcionales](https://github.com/SistemasTecTlaxiaco/SistemHuerto/wiki/Requisitos-no-funcionales)
 
 ## [Matriz de rastreabilidad  objetivos / requisitos](https://github.com/SistemasTecTlaxiaco/SistemHuerto/wiki/Matriz-de-rastreabilidad-objetivos--requisitos)
