@@ -1,0 +1,1 @@
+**Apartado para los diagramas de caso de uso.**
