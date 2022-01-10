@@ -1,1 +1,3 @@
-**Apartado para los objetivos del sistema.**
+| OBJ-01 | Version | Autores | Fuentes | Descripción | Subobjetivos | Importancia | Urgencia | Estado | Estabilidad | Comentarios |
+| :-------: | :-------: | :-------: | :-------: | :-----------: | :------------: | :-----------: | :--------: | :------: | :-----------: | :-----------: |
+| `Gestionar la venta de café orgánico`  | `1.0.2022` | `Yabin - Brisa - Jazmin: SistemHuerto` | `Documentación Huerto el Mamey` | `El sistema deberá ser capaz de gestionar la información de las ventas` | **`OBJ-x01`** `Realizar las transacciones con Blockchains` | `Vital` |` Hay Presión `| `Pendiente de Validación `| `Alta` | `La estabilidad es alta por el estado del objetivo` |
