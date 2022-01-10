@@ -1,1 +1,5 @@
-**Apartado para el catálogo de requisitos.**
+# Catalogó de requisitos del sistema 
+
+![](https://github.com/SistemasTecTlaxiaco/SistemHuerto/blob/main/Imagenes/wiki/Catalogo%20de%20requerimientos.png)
+
+_Ilustracion_
