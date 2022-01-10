@@ -1,0 +1,1 @@
+Apartado para los requisitos de sistema
