@@ -39,9 +39,9 @@
 # RF-08
 ![il](https://github.com/SistemasTecTlaxiaco/SistemHuerto/blob/main/Imagenes/wiki/rf-08.png)
 
-https://github.com/SistemasTecTlaxiaco/SistemHuerto/blob/main/Imagenes/wiki/ta8.png
+![](https://github.com/SistemasTecTlaxiaco/SistemHuerto/blob/main/Imagenes/wiki/ta8.png)
 
 # RF-09
 ![ilu](https://github.com/SistemasTecTlaxiaco/SistemHuerto/blob/main/Imagenes/wiki/rf-09.png)
 
-https://github.com/SistemasTecTlaxiaco/SistemHuerto/blob/main/Imagenes/wiki/ta9.png
+![](https://github.com/SistemasTecTlaxiaco/SistemHuerto/blob/main/Imagenes/wiki/ta9.png)
