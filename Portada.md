@@ -1,1 +1,1 @@
-![](https://github.com/SistemasTecTlaxiaco/SistemHuerto/blob/main/Imagenes/wiki/Portada.pdf)
+https://github.com/SistemasTecTlaxiaco/SistemHuerto/blob/main/Imagenes/wiki/Portada.pdf
