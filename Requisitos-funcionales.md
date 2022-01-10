@@ -4,9 +4,9 @@
 _Ilustración_
 
 # RF-01
-![Ilustración](https://github.com/SistemasTecTlaxiaco/SistemHuerto/blob/main/Imagenes/wiki/rf-01.png)
+ ![Ilustración](https://github.com/SistemasTecTlaxiaco/SistemHuerto/blob/main/Imagenes/wiki/rf-01.png)
 
-_Ilustración_
+  _Ilustración_
 
 ![](https://github.com/SistemasTecTlaxiaco/SistemHuerto/blob/main/Imagenes/wiki/ta1.png)
 
