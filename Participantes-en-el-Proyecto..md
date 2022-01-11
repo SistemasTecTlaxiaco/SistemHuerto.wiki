@@ -5,3 +5,5 @@
   |Brisa Osorio Ramirez|Programador y Analista :computer: :question:
   |Jazmin Lopez Riveros| Diseñadora :dizzy:
   |@ | Tester :mag:
+
+`Tabla 1 Participantes del Proyecto`
