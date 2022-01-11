@@ -2,4 +2,4 @@
 
 ![](https://github.com/SistemasTecTlaxiaco/SistemHuerto/blob/main/Imagenes/wiki/Catalogo%20de%20requerimientos.png)
 
-_Ilustracion_
+**`Ilustración 6 Catálogo de requerimientos`**
