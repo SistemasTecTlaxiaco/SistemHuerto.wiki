@@ -1,3 +1,10 @@
-| OBJ-01 | Version | Autores | Fuentes | Descripción | Subobjetivos | Importancia | Urgencia | Estado | Estabilidad | Comentarios |
-| :-------: | :-------: | :-------: | :-------: | :-----------: | :------------: | :-----------: | :--------: | :------: | :-----------: | :-----------: |
-| `Gestionar la venta de café orgánico`  | `1.0.2022` | `Yabin - Brisa - Jazmin: SistemHuerto` | `Documentación Huerto el Mamey` | `El sistema deberá ser capaz de gestionar la información de las ventas` | **`OBJ-x01`** `Realizar las transacciones con Blockchains` | `Vital` |` Hay Presión `| `Pendiente de Validación `| `Alta` | `La estabilidad es alta por el estado del objetivo` |
+# OBJ-01
+![OBJ-01](https://github.com/SistemasTecTlaxiaco/SistemHuerto/blob/main/Imagenes/wiki/OBJ-01.png)
+# OBJ-02
+![OBJ-02](https://github.com/SistemasTecTlaxiaco/SistemHuerto/blob/main/Imagenes/wiki/OBJ-02.png)
+# OBJ-03
+![OBJ-03](https://github.com/SistemasTecTlaxiaco/SistemHuerto/blob/main/Imagenes/wiki/OBJ-03.png)
+# OBJ-04
+![OBJ-04](https://github.com/SistemasTecTlaxiaco/SistemHuerto/blob/main/Imagenes/wiki/OBJ-04.png)
+# OBJ-05
+![OBJ-05](https://github.com/SistemasTecTlaxiaco/SistemHuerto/blob/main/Imagenes/wiki/OBJ-05.png)
