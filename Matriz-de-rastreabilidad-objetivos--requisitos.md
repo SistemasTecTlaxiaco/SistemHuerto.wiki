@@ -1,4 +1,4 @@
 # Matriz de Trazabilidad 
 ![](https://github.com/SistemasTecTlaxiaco/SistemHuerto/blob/main/Imagenes/wiki/Matriz.png)
 
-_Ilustracion_
+**`Ilustración 30 Matriz de trazabilidad`**
