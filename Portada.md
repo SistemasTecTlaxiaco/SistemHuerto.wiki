@@ -9,11 +9,12 @@
 > > >  * Yabin España Aparicio
 > > >  * Jazmín López Riveros
 > > >  * Brisa Osorio Ramírez
+> > >  * Javier Noé Cruz España
 > > > ### **DOCENTE:** Ing. José Alfredo Román Cruz
-> > > ### **MATERIA: Fundamentos de Ingeniería de Software** 
+> > > ### **MATERIA: Ingeniería de Software** 
 > > > ### CARRERA: Ingeniería en Sistemas Computacionales
-> > > ### SEMESTRE: Quinto 
+> > > ### SEMESTRE: Sexto
 
 > >
 
-> > > ####  Heroica Ciudad de Tlaxiaco, Oaxaca, a 10 de Enero del 2022
+> > > ####  Heroica Ciudad de Tlaxiaco, Oaxaca, a 10 de Junio del 2022
